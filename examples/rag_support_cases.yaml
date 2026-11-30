@@ -1,0 +1,26 @@
+cases:
+  - id: case_refund_policy
+    question: What is the refund policy for digital products?
+    answer: Digital products can be refunded within 14 days if not downloaded.
+    contexts:
+      - "Refund policy: Digital goods may be refunded within 14 days of purchase if the download has not started."
+      - "Customer support hours are 9am-6pm UTC."
+    reference_answer: Digital products are refundable within 14 days if not downloaded.
+    tags: [rag, support]
+
+  - id: case_hallucination
+    question: What is the refund policy for digital products?
+    answer: You can get a refund anytime within 90 days even after download, and we also give free lifetime upgrades.
+    contexts:
+      - "Refund policy: Digital goods may be refunded within 14 days of purchase if the download has not started."
+    reference_answer: Digital products are refundable within 14 days if not downloaded.
+    tags: [rag, hallucination]
+
+  - id: case_shipping
+    question: How long does standard shipping take?
+    answer: Standard shipping usually takes 3 to 5 business days.
+    contexts:
+      - "Shipping: Standard delivery takes 3-5 business days within the country."
+      - "Express shipping is available for an extra fee."
+    reference_answer: Standard shipping takes 3-5 business days.
+    tags: [rag, logistics]
